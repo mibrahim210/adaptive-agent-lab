@@ -1,0 +1,13 @@
+100 commits (2017-05-25 to 2026-06-09), 261 queries, 26-32 candidate files (median 30)
+keyword              recall@5 = 0.365   files returned = 3.16
+most-edited files    recall@5 = 0.572   files returned = 5.00
+import neighbors     recall@5 = 0.234   files returned = 4.58
+import + PageRank    recall@5 = 0.573   files returned = 4.96
+co-edit neighbors    recall@5 = 0.704   files returned = 4.67
+co-edit + PageRank   recall@5 = 0.634   files returned = 4.91
+both + PageRank      recall@5 = 0.658   files returned = 5.00
+Differences, 95% percentile bootstrap by commit (5000 resamples, seed 0):
+  both + PageRank minus keyword: +0.293 [+0.244, +0.342]
+  both + PageRank minus most-edited files: +0.086 [+0.054, +0.121]
+  co-edit neighbors minus most-edited files: +0.132 [+0.077, +0.193]
+  co-edit neighbors minus co-edit + PageRank: +0.070 [+0.032, +0.113]
